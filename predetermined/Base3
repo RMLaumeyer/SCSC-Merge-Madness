@@ -1,0 +1,6 @@
+print("Hello champion")
+
+def sumList (list nums):
+    while nums:
+        return nums[0]+sumList[1:]
+    return 0
