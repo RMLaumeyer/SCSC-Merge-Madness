@@ -1,0 +1,10 @@
+print("hello universe")
+
+def sumList (L):
+    sum = 0
+    for i in L: 
+        sum += i
+    return sum
+
+
+print(sumList([1,2,3]))
