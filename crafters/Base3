@@ -1,0 +1,8 @@
+print("Hello Universe")
+
+def sumList (list nums):
+    sum = 0
+    for i in nums:
+        sum += i
+    return sum
+    
